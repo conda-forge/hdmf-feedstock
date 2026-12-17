@@ -1,6 +1,6 @@
 {% set name = "hdmf" %}
-{% set version = "6.2.0" %}
-{% set sha256 = "47dd0d0ebdf834b0cc5d1fdbe6b73d718549cffa489e47f68f638a4add20b65d" %}
+{% set version = "6.3.0" %}
+{% set sha256 = "8fcd42481823e1378f047473767e524acd8474e67579ea85d26fc22401a7592e" %}
 {% set python_min = "3.10" %}
 
 package:
